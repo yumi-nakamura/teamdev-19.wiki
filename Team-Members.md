@@ -8,3 +8,5 @@
 | [@yoshino931107](https://github.com/yoshino931107) | Yoshino               | yoshino931107   | マツタニさん   | よしの |
 | [@yukiguninoinu](https://github.com/yukiguninoinu) | ユキグニノイヌ        | yukiguninoinu   | タナカさん     | Tanaka |
 | [@Yuuki883](https://github.com/Yuuki883)           | Yuki                  | Yuuki883        | サイトウさん   | ユウキ |
+
+※はメンターです。
