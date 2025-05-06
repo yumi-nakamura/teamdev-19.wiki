@@ -3,6 +3,10 @@
 ようこそ、**TeamDev-19** のチームWikiへ！  
 このWikiは、開発チームのための情報ハブです。以下のセクションから必要な情報にアクセスしてください。
 
+- わからないことなどありましたらSlackのチャンネルで質問をしていきましょう。
+- プルリクエストもミーティング日に出したりするとレビューや修正などにもお時間かかるので完了しない可能性も出てくるので、そちらを見越して進めましょう。
+- GitHub Project にてステータスがReadyになっているもので、Assigneesに誰も選択されていないものは現在フリーの状態なのでお好きなものを取り組んでください。
+
 ---
 
 ## 📂 メインセクション一覧
@@ -42,6 +46,13 @@
 - [📁 GitHub リポジトリ](https://github.com/yumi-nakamura/teamdev-19)
 - [📌 Issue一覧](https://github.com/yumi-nakamura/teamdev-19/issues)
 - [📦 Pull Requests](https://github.com/yumi-nakamura/teamdev-19/pulls)
+
+## Slackなどで紹介された参考サイト
+- [プルリクエストの内容をローカル環境で稼働確認する(github) - Qiita](https://qiita.com/great084/items/ad74dd064a2c2bc47cff)
+- [【Git・Github】ローカルにないリモートブランチを取り込む方法](https://midorigame-jo.com/git-fetch-branch/)
+- [【Git】リモートからの取得とリモートへの反映で行っていること(fetch,pull,push) - Qiita](https://qiita.com/forest1/items/db5ac003d310449743ca)
+- [プルリクエストでの「Start a review」と「Add single comment」の使い分け](https://bake0937.hatenablog.com/entry/2019/10/24/145241)
+- [バージョン管理ワークフローはいくつかあって、今回のチーム開発の進め方はGitHub Flowというワークフローです。](https://atmarkit.itmedia.co.jp/ait/articles/1708/01/news015.html)
 
 ---
 
