@@ -37,7 +37,7 @@
 | 開催日           | 毎週 日曜 21:00〜 [meet]（https://meet.google.com/nri-jrak-ufg）                 |
 | 目的             | 進捗確認・相談 Issueをいつ誰が担当するのか、不明点の解消      |
 | 事前準備         | 進捗報告を指定のIssuesに記載 |
-| 議事録   | 今のところ取れてません(´・ω・｀)ごめんね。 |
+| 議事録   | [5月11日](https://github.com/yumi-nakamura/teamdev-19/issues/72#issuecomment-2869842916) |
 | 備考   | お休みする場合はSlackで全員にお知らせください。 |
 ---
 
